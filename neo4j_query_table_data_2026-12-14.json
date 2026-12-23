@@ -1,0 +1,509 @@
+[
+  {
+    "name": "Disorder",
+    "cnt": 92357,
+    "parents": [
+      "Finding",
+      "Disorder",
+      "Snomed_rt_ctv3"
+    ]
+  },
+  {
+    "name": "Procedure",
+    "cnt": 57089,
+    "parents": [
+      "Snomed_rt_ctv3",
+      "Procedure"
+    ]
+  },
+  {
+    "name": "Body_structure",
+    "cnt": 36779,
+    "parents": [
+      "Snomed_rt_ctv3",
+      "Body_structure"
+    ]
+  },
+  {
+    "name": "Finding",
+    "cnt": 36642,
+    "parents": [
+      "Snomed_rt_ctv3",
+      "Finding"
+    ]
+  },
+  {
+    "name": "Organism",
+    "cnt": 34763,
+    "parents": [
+      "Snomed_rt_ctv3",
+      "Organism"
+    ]
+  },
+  {
+    "name": "Substance",
+    "cnt": 29191,
+    "parents": [
+      "Snomed_rt_ctv3",
+      "Substance"
+    ]
+  },
+  {
+    "name": "Physical_object",
+    "cnt": 14103,
+    "parents": [
+      "Product",
+      "Snomed_rt_ctv3",
+      "Physical_object",
+      "Medicinal_product"
+    ]
+  },
+  {
+    "name": "Qualifier_value",
+    "cnt": 11257,
+    "parents": [
+      "Snomed_rt_ctv3",
+      "Qualifier_value"
+    ]
+  },
+  {
+    "name": "Observable_entity",
+    "cnt": 11044,
+    "parents": [
+      "Snomed_rt_ctv3",
+      "Observable_entity"
+    ]
+  },
+  {
+    "name": "Medicinal_product",
+    "cnt": 8687,
+    "parents": [
+      "Product",
+      "Medicinal_product",
+      "Physical_object",
+      "Snomed_rt_ctv3"
+    ]
+  },
+  {
+    "name": "Clinical_drug",
+    "cnt": 8370,
+    "parents": [
+      "Product",
+      "Medicinal_product_form",
+      "Clinical_drug",
+      "Physical_object",
+      "Medicinal_product",
+      "Snomed_rt_ctv3"
+    ]
+  },
+  {
+    "name": "Medicinal_product_form",
+    "cnt": 7343,
+    "parents": [
+      "Product",
+      "Medicinal_product",
+      "Medicinal_product_form",
+      "Physical_object",
+      "Snomed_rt_ctv3"
+    ]
+  },
+  {
+    "name": "Morphologic_abnormality",
+    "cnt": 5196,
+    "parents": [
+      "Body_structure",
+      "Morphologic_abnormality",
+      "Snomed_rt_ctv3"
+    ]
+  },
+  {
+    "name": "Situation",
+    "cnt": 5107,
+    "parents": [
+      "Snomed_rt_ctv3",
+      "Situation"
+    ]
+  },
+  {
+    "name": "Occupation",
+    "cnt": 3498,
+    "parents": [
+      "Social_concept",
+      "Occupation",
+      "Snomed_rt_ctv3"
+    ]
+  },
+  {
+    "name": "Event",
+    "cnt": 3316,
+    "parents": [
+      "Snomed_rt_ctv3",
+      "Event"
+    ]
+  },
+  {
+    "name": "Regime_therapy",
+    "cnt": 3107,
+    "parents": [
+      "Procedure",
+      "Regime_therapy",
+      "Snomed_rt_ctv3"
+    ]
+  },
+  {
+    "name": "Specimen",
+    "cnt": 1843,
+    "parents": [
+      "Snomed_rt_ctv3",
+      "Specimen"
+    ]
+  },
+  {
+    "name": "Product",
+    "cnt": 1553,
+    "parents": [
+      "Physical_object",
+      "Medicinal_product",
+      "Snomed_rt_ctv3",
+      "Product"
+    ]
+  },
+  {
+    "name": "Assessment_scale",
+    "cnt": 1464,
+    "parents": [
+      "Staging_scale",
+      "Assessment_scale",
+      "Snomed_rt_ctv3"
+    ]
+  },
+  {
+    "name": "Environment",
+    "cnt": 1217,
+    "parents": [
+      "Environment_location",
+      "Environment",
+      "Snomed_rt_ctv3"
+    ]
+  },
+  {
+    "name": "Attribute",
+    "cnt": 1195,
+    "parents": [
+      "Linkage_concept",
+      "Attribute",
+      "Metadata",
+      "Snomed_rt_ctv3"
+    ]
+  },
+  {
+    "name": "Cell",
+    "cnt": 1069,
+    "parents": [
+      "Morphologic_abnormality",
+      "Body_structure",
+      "Cell_structure",
+      "Cell",
+      "Snomed_rt_ctv3"
+    ]
+  },
+  {
+    "name": "Cell_structure",
+    "cnt": 897,
+    "parents": [
+      "Body_structure",
+      "Cell_structure",
+      "Snomed_rt_ctv3"
+    ]
+  },
+  {
+    "name": "Geographic_location",
+    "cnt": 657,
+    "parents": [
+      "Environment_location",
+      "Geographic_location",
+      "Snomed_rt_ctv3"
+    ]
+  },
+  {
+    "name": "Record_artifact",
+    "cnt": 522,
+    "parents": [
+      "Snomed_rt_ctv3",
+      "Record_artifact"
+    ]
+  },
+  {
+    "name": "Dose_form",
+    "cnt": 449,
+    "parents": [
+      "Qualifier_value",
+      "Dose_form",
+      "Snomed_rt_ctv3"
+    ]
+  },
+  {
+    "name": "Person",
+    "cnt": 444,
+    "parents": [
+      "Social_concept",
+      "Person",
+      "Snomed_rt_ctv3"
+    ]
+  },
+  {
+    "name": "Disposition",
+    "cnt": 412,
+    "parents": [
+      "Qualifier_value",
+      "Disposition",
+      "Snomed_rt_ctv3"
+    ]
+  },
+  {
+    "name": "Namespace_concept",
+    "cnt": 347,
+    "parents": [
+      "Metadata",
+      "Namespace_concept",
+      "Snomed_rt_ctv3"
+    ]
+  },
+  {
+    "name": "Foundation_metadata_concept",
+    "cnt": 300,
+    "parents": [
+      "Metadata",
+      "Foundation_metadata_concept",
+      "Snomed_rt_ctv3"
+    ]
+  },
+  {
+    "name": "Religion_philosophy",
+    "cnt": 205,
+    "parents": [
+      "Social_concept",
+      "Religion_philosophy",
+      "Snomed_rt_ctv3"
+    ]
+  },
+  {
+    "name": "Physical_force",
+    "cnt": 172,
+    "parents": [
+      "Snomed_rt_ctv3",
+      "Physical_force"
+    ]
+  },
+  {
+    "name": "Tumor_staging",
+    "cnt": 165,
+    "parents": [
+      "Staging_scale",
+      "Tumor_staging",
+      "Snomed_rt_ctv3"
+    ]
+  },
+  {
+    "name": "Role",
+    "cnt": 127,
+    "parents": [
+      "Qualifier_value",
+      "Role",
+      "Snomed_rt_ctv3"
+    ]
+  },
+  {
+    "name": "Basic_dose_form",
+    "cnt": 70,
+    "parents": [
+      "Qualifier_value",
+      "Basic_dose_form",
+      "Snomed_rt_ctv3"
+    ]
+  },
+  {
+    "name": "Unit_of_presentation",
+    "cnt": 59,
+    "parents": [
+      "Qualifier_value",
+      "Unit_of_presentation",
+      "Snomed_rt_ctv3"
+    ]
+  },
+  {
+    "name": "Core_metadata_concept",
+    "cnt": 59,
+    "parents": [
+      "Metadata",
+      "Core_metadata_concept",
+      "Snomed_rt_ctv3"
+    ]
+  },
+  {
+    "name": "Staging_scale",
+    "cnt": 36,
+    "parents": [
+      "Snomed_rt_ctv3",
+      "Staging_scale"
+    ]
+  },
+  {
+    "name": "Intended_site",
+    "cnt": 34,
+    "parents": [
+      "Qualifier_value",
+      "Intended_site",
+      "Snomed_rt_ctv3"
+    ]
+  },
+  {
+    "name": "Social_concept",
+    "cnt": 23,
+    "parents": [
+      "Snomed_rt_ctv3",
+      "Social_concept"
+    ]
+  },
+  {
+    "name": "Administration_method",
+    "cnt": 20,
+    "parents": [
+      "Qualifier_value",
+      "Administration_method",
+      "Snomed_rt_ctv3"
+    ]
+  },
+  {
+    "name": "Calculation",
+    "cnt": 11,
+    "parents": [
+      "Qualifier_value",
+      "Calculation",
+      "Snomed_rt_ctv3"
+    ]
+  },
+  {
+    "name": "Racial_group",
+    "cnt": 9,
+    "parents": [
+      "Social_concept",
+      "Racial_group",
+      "Snomed_rt_ctv3"
+    ]
+  },
+  {
+    "name": "Release_characteristic",
+    "cnt": 8,
+    "parents": [
+      "Qualifier_value",
+      "Release_characteristic",
+      "Snomed_rt_ctv3"
+    ]
+  },
+  {
+    "name": "Transformation",
+    "cnt": 8,
+    "parents": [
+      "Qualifier_value",
+      "Transformation",
+      "Snomed_rt_ctv3"
+    ]
+  },
+  {
+    "name": "Link_assertion",
+    "cnt": 8,
+    "parents": [
+      "Linkage_concept",
+      "Link_assertion",
+      "Metadata",
+      "Snomed_rt_ctv3"
+    ]
+  },
+  {
+    "name": "State_of_matter",
+    "cnt": 5,
+    "parents": [
+      "Qualifier_value",
+      "State_of_matter",
+      "Snomed_rt_ctv3"
+    ]
+  },
+  {
+    "name": "Owl_metadata_concept",
+    "cnt": 5,
+    "parents": [
+      "Metadata",
+      "Owl_metadata_concept",
+      "Snomed_rt_ctv3"
+    ]
+  },
+  {
+    "name": "Snomed_rt_ctv3",
+    "cnt": 1,
+    "parents": [
+
+    ]
+  },
+  {
+    "name": "Linkage_concept",
+    "cnt": 1,
+    "parents": [
+      "Metadata",
+      "Snomed_rt_ctv3"
+    ]
+  },
+  {
+    "name": "Metadata",
+    "cnt": 1,
+    "parents": [
+      "Snomed_rt_ctv3"
+    ]
+  },
+  {
+    "name": "Supplier",
+    "cnt": 1,
+    "parents": [
+      "Qualifier_value",
+      "Snomed_rt_ctv3"
+    ]
+  },
+  {
+    "name": "Product_name",
+    "cnt": 1,
+    "parents": [
+      "Qualifier_value",
+      "Snomed_rt_ctv3"
+    ]
+  },
+  {
+    "name": "Environment_location",
+    "cnt": 1,
+    "parents": [
+      "Snomed_rt_ctv3"
+    ]
+  },
+  {
+    "name": "Navigational_concept",
+    "cnt": 1,
+    "parents": [
+      "Special_concept",
+      "Snomed_rt_ctv3"
+    ]
+  },
+  {
+    "name": "Special_concept",
+    "cnt": 1,
+    "parents": [
+      "Snomed_rt_ctv3"
+    ]
+  },
+  {
+    "name": "Ethnic_group",
+    "cnt": 1,
+    "parents": [
+      "Social_concept",
+      "Snomed_rt_ctv3"
+    ]
+  }
+]

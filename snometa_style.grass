@@ -1,0 +1,731 @@
+node.snometa_Ethnic_group {
+  color: #00cff9;
+  size: 25px;
+}
+
+node.snometa_Link_assertion {
+  color: #dbac8d;
+  size: 25px;
+}
+
+node.snometa_Special_concept {
+  color: #b9c9f9;
+  size: 25px;
+}
+
+node.snometa_Navigational_concept {
+  color: #b7d0b1;
+  size: 25px;
+}
+
+node.snometa_Owl_metadata_concept {
+  color: #94ccf3;
+  size: 25px;
+}
+
+node.snometa_Calculation {
+  color: #6cb2ec;
+  size: 25px;
+}
+
+node.snometa_Racial_group {
+  color: #94bcaa;
+  size: 25px;
+}
+
+node.snometa_Environment_location {
+  color: #f29798;
+  size: 25px;
+}
+
+node.snometa_Product_name {
+  color: #8fd8a7;
+  size: 25px;
+}
+
+node.snometa_Supplier {
+  color: #4cb8e8;
+  size: 25px;
+}
+
+node.snometa_Metadata {
+  color: #3bb7df;
+  size: 25px;
+}
+
+node.snometa_Linkage_concept {
+  color: #e59bff;
+  size: 25px;
+}
+
+node.snometa_Snomed_rt_ctv3 {
+  color: #b8b020;
+  size: 25px;
+}
+
+node.snometa_Staging_scale {
+  color: #e09268;
+  size: 25px;
+}
+
+node.snometa_Role {
+  color: #85edbc;
+  size: 25px;
+}
+
+node.snometa_Namespace_concept {
+  color: #ff8fcc;
+  size: 25px;
+}
+
+node.snometa_Core_metadata_concept {
+  color: #32e9ff;
+  size: 25px;
+}
+
+node.snometa_Foundation_metadata_concept {
+  color: #83b290;
+  size: 25px;
+}
+
+node.snometa_Geographic_location {
+  color: #d8bfff;
+  size: 25px;
+}
+
+node.snometa_Unit_of_presentation {
+  color: #8ff2ff;
+  size: 25px;
+}
+
+node.snometa_Medicinal_product_form {
+  color: #f0b18b;
+  size: 25px;
+}
+
+node.snometa_Clinical_drug {
+  color: #b0bbff;
+  size: 25px;
+}
+
+node.snometa_Attribute {
+  color: #5dd9ff;
+  size: 25px;
+}
+
+node.snometa_Tumor_staging {
+  color: #edd286;
+  size: 25px;
+}
+
+node.snometa_State_of_matter {
+  color: #eef660;
+  size: 25px;
+}
+
+node.snometa_Basic_dose_form {
+  color: #00dbe7;
+  size: 25px;
+}
+
+node.snometa_Transformation {
+  color: #7fc3f5;
+  size: 25px;
+}
+
+node.snometa_Administration_method {
+  color: #92c2f6;
+  size: 25px;
+}
+
+node.snometa_Intended_site {
+  color: #00cfb8;
+  size: 25px;
+}
+
+node.snometa_Release_characteristic {
+  color: #b0bb88;
+  size: 25px;
+}
+
+node.snometa_Dose_form {
+  color: #f584e7;
+  size: 25px;
+}
+
+node.snometa_Social_concept {
+  color: #7dc2c3;
+  size: 25px;
+}
+
+node.snometa_Assessment_scale {
+  color: #ffb789;
+  size: 25px;
+}
+
+node.snometa_Record_artifact {
+  color: #6ef7f2;
+  size: 25px;
+}
+
+node.snometa_Situation {
+  color: #fb8e22;
+  size: 25px;
+}
+
+node.snometa_Religion_philosophy {
+  color: #fd9f81;
+  size: 25px;
+}
+
+node.snometa_Specimen {
+  color: #aeadec;
+  size: 25px;
+}
+
+node.snometa_Physical_force {
+  color: #e3b24d;
+  size: 25px;
+}
+
+node.snometa_Environment {
+  color: #e4e3ff;
+  size: 25px;
+}
+
+node.snometa_Person {
+  color: #ffcbff;
+  size: 25px;
+}
+
+node.snometa_Cell {
+  color: #fc7c00;
+  size: 25px;
+}
+
+node.snometa_Medicinal_product {
+  color: #87ff98;
+  size: 25px;
+}
+
+node.snometa_Product {
+  color: #abd2bd;
+  size: 25px;
+}
+
+node.snometa_Regime_therapy {
+  color: #59f3e6;
+  size: 25px;
+}
+
+node.snometa_Cell_structure {
+  color: #b5a05d;
+  size: 25px;
+}
+
+node.snometa_Observable_entity {
+  color: #c6c0f2;
+  size: 25px;
+}
+
+node.snometa_Finding {
+  color: #46c5d0;
+  size: 25px;
+}
+
+node.snometa_Event {
+  color: #00c0a5;
+  size: 25px;
+}
+
+node.snometa_Disorder {
+  color: #e69300;
+  size: 25px;
+}
+
+node.snometa_Disposition {
+  color: #fcbfbd;
+  size: 25px;
+}
+
+node.snometa_Physical_object {
+  color: #c79a2f;
+  size: 25px;
+}
+
+node.snometa_Occupation {
+  color: #91ffdf;
+  size: 25px;
+}
+
+node.snometa_Body_structure {
+  color: #ffa4c4;
+  size: 25px;
+}
+
+node.snometa_Qualifier_value {
+  color: #d6a6c6;
+  size: 25px;
+}
+
+node.snometa_Morphologic_abnormality {
+  color: #ffbdff;
+  size: 25px;
+}
+
+node.snometa_Procedure {
+  color: #ffceff;
+  size: 25px;
+}
+
+node.snometa_Substance {
+  color: #00dbff;
+  size: 25px;
+}
+
+node.snometa_Organism {
+  color: #90faf3;
+  size: 25px;
+}
+
+node.Model_component {
+  color: #e6b0f5;
+  size: 25px;
+}
+
+node.Staging_and_scales {
+  color: #e676ab;
+  size: 25px;
+}
+
+node.Situation_explicit_context {
+  color: #68e4e8;
+  size: 25px;
+}
+
+node.Social_context {
+  color: #ffd2a2;
+  size: 25px;
+}
+
+node.Pharmaceutical_product {
+  color: #ada2ff;
+  size: 25px;
+}
+
+node.Clinical_finding {
+  color: #6ebddd;
+  size: 25px;
+}
+
+node.Top_Clinical_finding {
+  color: #ff8a8a;
+  size: 25px;
+}
+
+node.Unit_of_presentation {
+  color: #c2d0f9;
+  size: 25px;
+}
+
+node.Tumor_staging {
+  color: #d8a4ff;
+  size: 25px;
+}
+
+node.Transformation {
+  color: #a29bc4;
+  size: 25px;
+}
+
+node.Supplier {
+  color: #d496ad;
+  size: 25px;
+}
+
+node.Substance {
+  color: #bba072;
+  size: 25px;
+}
+
+node.State_of_matter {
+  color: #f5b79e;
+  size: 25px;
+}
+
+node.Staging_scale {
+  color: #88b956;
+  size: 25px;
+}
+
+node.Specimen {
+  color: #d2d2ff;
+  size: 25px;
+}
+
+node.Special_concept {
+  color: #c1b6e1;
+  size: 25px;
+}
+
+node.Social_concept {
+  color: #bfb0e8;
+  size: 25px;
+}
+
+node.Snomed_rt_ctv3 {
+  color: #ff7946;
+  size: 25px;
+}
+
+node.Situation {
+  color: #47d469;
+  size: 25px;
+}
+
+node.Role {
+  color: #d6e9c6;
+  size: 25px;
+}
+
+node.Religion_philosophy {
+  color: #c59b2e;
+  size: 25px;
+}
+
+node.Release_characteristic {
+  color: #d1b1d5;
+  size: 25px;
+}
+
+node.Regime_therapy {
+  color: #ead07a;
+  size: 25px;
+}
+
+node.Record_artifact {
+  color: #cda4ec;
+  size: 25px;
+}
+
+node.Racial_group {
+  color: #56facd;
+  size: 25px;
+}
+
+node.Qualifier_value {
+  color: #85d8f4;
+  size: 25px;
+}
+
+node.Product_name {
+  color: #f9ceff;
+  size: 25px;
+}
+
+node.Product {
+  color: #e4a8ff;
+  size: 25px;
+}
+
+node.Procedure {
+  color: #9791ff;
+  size: 25px;
+}
+
+node.Physical_object {
+  color: #00c1c9;
+  size: 25px;
+}
+
+node.Physical_force {
+  color: #adffba;
+  size: 25px;
+}
+
+node.Person {
+  color: #abaa86;
+  size: 25px;
+}
+
+node.Owl_metadata_concept {
+  color: #ffbf9f;
+  size: 25px;
+}
+
+node.Organism {
+  color: #3db3f5;
+  size: 25px;
+}
+
+node.Occupation {
+  color: #ffc7ef;
+  size: 25px;
+}
+
+node.Observable_entity {
+  color: #d6aca4;
+  size: 25px;
+}
+
+node.Navigational_concept {
+  color: #ccdfbd;
+  size: 25px;
+}
+
+node.Namespace_concept {
+  color: #f9afc4;
+  size: 25px;
+}
+
+node.Morphologic_abnormality {
+  color: #e2cfff;
+  size: 25px;
+}
+
+node.Metadata {
+  color: #b1bb88;
+  size: 25px;
+}
+
+node.Medicinal_product_form {
+  color: #ffae5b;
+  size: 25px;
+}
+
+node.Medicinal_product {
+  color: #ecc1c6;
+  size: 25px;
+}
+
+node.Linkage_concept {
+  color: #00bac4;
+  size: 25px;
+}
+
+node.Link_assertion {
+  color: #d4b1ff;
+  size: 25px;
+}
+
+node.Intended_site {
+  color: #00e6ff;
+  size: 25px;
+}
+
+node.Geographic_location {
+  color: #4caccb;
+  size: 25px;
+}
+
+node.Foundation_metadata_concept {
+  color: #c49bf3;
+  size: 25px;
+}
+
+node.Finding {
+  color: #ace7ff;
+  size: 25px;
+}
+
+node.Event {
+  color: #b5e6fe;
+  size: 25px;
+}
+
+node.Ethnic_group {
+  color: #fcceff;
+  size: 25px;
+}
+
+node.Environment_location {
+  color: #e28cff;
+  size: 25px;
+}
+
+node.Environment {
+  color: #f3adff;
+  size: 25px;
+}
+
+node.Dose_form {
+  color: #0acdd2;
+  size: 25px;
+}
+
+node.Disposition {
+  color: #b3d7a3;
+  size: 25px;
+}
+
+node.Disorder {
+  color: #00ffff;
+  size: 25px;
+}
+
+node.Core_metadata_concept {
+  color: #5cffff;
+  size: 25px;
+}
+
+node.Concept {
+  color: #bbbf54;
+  size: 25px;
+}
+
+node.Clinical_drug {
+  color: #9eaacb;
+  size: 25px;
+}
+
+node.Cell_structure {
+  color: #56f3ff;
+  size: 25px;
+}
+
+node.Cell {
+  color: #d0a83e;
+  size: 25px;
+}
+
+node.Calculation {
+  color: #c48c9c;
+  size: 25px;
+}
+
+node.Body_structure {
+  color: #6de8e7;
+  size: 25px;
+}
+
+node.Basic_dose_form {
+  color: #68cf6a;
+  size: 25px;
+}
+
+node.Attribute {
+  color: #feac9a;
+  size: 25px;
+}
+
+node.Assessment_scale {
+  color: #7bc9ba;
+  size: 25px;
+}
+
+node.Administration_method {
+  color: #7fc52e;
+  size: 25px;
+}
+
+relationship.ASSOCIATED_MORPHOLOGY {
+  width: 1px;
+}
+
+relationship.CAUSATIVE_AGENT {
+  width: 1px;
+}
+
+relationship.FINDING_SITE {
+  width: 1px;
+}
+
+relationship.HAS_ACTIVE_INGREDIENT {
+  width: 1px;
+}
+
+relationship.HAS_ATTRIBUTE {
+  width: 1px;
+}
+
+relationship.HAS_MANUFACTURED_DOSE_FORM {
+  width: 1px;
+}
+
+relationship.HAS_PRECISE_ACTIVE_INGREDIENT {
+  width: 1px;
+}
+
+relationship.IS_A {
+  width: 1px;
+}
+
+relationship.METHOD {
+  width: 1px;
+}
+
+relationship.PROCEDURE_SITE {
+  width: 1px;
+}
+
+relationship.PROCEDURE_SITE_DIRECT {
+  width: 1px;
+}
+
+relationship.PROCEDURE_SITE_INDIRECT {
+  width: 1px;
+}
+
+relationship.USING_ACCESS_DEVICE {
+  width: 1px;
+}
+
+relationship.USING_DEVICE {
+  width: 1px;
+}
+
+relationship.snometa_IS_A {
+  width: 1px;
+}
+
+relationship.snometa_HAS_ATTRIBUTE {
+  width: 1px;
+}
+
+relationship.snometa_METHOD {
+  width: 1px;
+}
+
+relationship.snometa_PROCEDURE_SITE_DIRECT {
+  width: 1px;
+}
+
+relationship.snometa_PROCEDURE_SITE_INDIRECT {
+  width: 1px;
+}
+
+relationship.snometa_USING_DEVICE {
+  width: 1px;
+}
+
+relationship.snometa_FINDING_SITE {
+  width: 1px;
+}
+
+relationship.snometa_ASSOCIATED_MORPHOLOGY {
+  width: 1px;
+}
+
+relationship.snometa_PROCEDURE_SITE {
+  width: 1px;
+}
+
+relationship.snometa_CAUSATIVE_AGENT {
+  width: 1px;
+}
+
+relationship.snometa_USING_ACCESS_DEVICE {
+  width: 1px;
+}
+
+relationship.snometa_HAS_ACTIVE_INGREDIENT {
+  width: 1px;
+}
+
+relationship.snometa_HAS_MANUFACTURED_DOSE_FORM {
+  width: 1px;
+}
+
+relationship.snometa_HAS_PRECISE_ACTIVE_INGREDIENT {
+  width: 1px;
+}
