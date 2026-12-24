@@ -65,13 +65,15 @@ MATCH (root {conceptId: '900000000000441003'})<-[:IS_A*0..]-(n) SET n:Model_comp
 MATCH (root {conceptId: '370115009'})<-[:IS_A*0..]-(n) SET n:Special_concept;
 
 
-
+/*******************************************************************************************/
+// TBox 만들기
+/*******************************************************************************************/
 MATCH (a)-[r]->(b)
 WHERE NOT a:snometa AND NOT b:snometa
-WITH labels(a)[0] AS source,
-     type(r) AS rel,
-     labels(b)[0] AS target,
-     count(*) AS cnt
+WITH [l IN labels(a) WHERE l <> 'Concept'][0] AS source,
+       type(r) AS rel,
+       [l IN labels(b) WHERE l <> 'Concept'][0] AS target,
+       count(*) AS cnt
 WHERE source IS NOT NULL AND target IS NOT NULL
 
 // 1. 출발 메타 노드: [:snometa :snometa_{source}]
@@ -97,6 +99,29 @@ CALL apoc.merge.relationship(
 ) YIELD rel AS m_rel
 
 RETURN count(m_rel) AS created_meta_edges;
+
+
+
+/*******************************************************************************************/
+// HAS_ATTRIBUTE 관계를 가진 edge에 대해서 별도 edge로 승격
+/*******************************************************************************************/
+:auto MATCH ()-[r:HAS_ATTRIBUTE]->()
+WHERE r.rel_name IN [
+  "DIRECT_SUBSTANCE",    
+  "CLINICAL_COURSE",     
+  "HAS_SPECIMEN",        
+  "HAS_FOCUS",           
+  "HAS_INTENT",          
+  "FINDING_CONTEXT",     
+  "ASSOCIATED_FINDING",  
+  "ASSOCIATED_PROCEDURE"
+]
+CALL (r) {
+  CALL apoc.refactor.setType(r, r.rel_name) YIELD output
+  RETURN output
+} IN TRANSACTIONS OF 10000 ROWS
+RETURN count(output) AS updated_cnt;
+
 
 
 
@@ -247,3 +272,18 @@ MERGE (o)-[r2:MAP_CONTEXT_PROCEDURE]->(ctx)
 MERGE (o)-[r3:MAP_CONTEXT_SITE]->(ctx_site)
 
 RETURN o, r1, r2, r3, p, ctx, ctx_site;
+
+
+Cypher
+// 1. (미생성 시) 인덱스 확인/생성
+CREATE CONSTRAINT concept_id_unique IF NOT EXISTS
+FOR (c:Concept) REQUIRE c.conceptId IS UNIQUE;
+
+// 2. 한글 대표용어 & 동의어 일괄 병합 적재
+:auto LOAD CSV WITH HEADERS FROM 'file:///neo4j_ko_terms.tsv' AS row
+FIELDTERMINATOR '\t'
+CALL (row) {
+  MATCH (c:Concept {conceptId: row.conceptId})
+  SET c.term_ko = CASE WHEN row.term_ko <> '' THEN row.term_ko ELSE c.term_ko END,
+      c.synonyms_ko = CASE WHEN row.synonyms_ko <> '' THEN split(row.synonyms_ko, '|') ELSE c.synonyms_ko END
+} IN TRANSACTIONS OF 10000 ROWS;

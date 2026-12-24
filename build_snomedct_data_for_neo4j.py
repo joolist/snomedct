@@ -57,20 +57,72 @@ rels = pd.read_csv(rel_file, sep="\t", dtype=str)
 active_rels = rels[rels["active"] == "1"][["sourceId", "destinationId", "typeId", "relationshipGroup"]].copy()
 
 # SNOMED-CT 주요 핵심 종차(Attribute) 코드 매핑 (나머지는 HAS_ATTRIBUTE로 처리)
+# REL_TYPE_MAP = {
+#     # --- 기존 핵심 13개 ---
+#     "116680003": "IS_A",                            # 유개념 계층
+#     "363698007": "FINDING_SITE",                    # 병변 부위
+#     "116676008": "ASSOCIATED_MORPHOLOGY",           # 병리학적 형태
+#     "363704007": "PROCEDURE_SITE",                  # 시술 부위 (전체)
+#     "405813007": "PROCEDURE_SITE_DIRECT",           # 직접 시술 부위
+#     "405814001": "PROCEDURE_SITE_INDIRECT",         # 간접 시술 부위
+#     "260686004": "METHOD",                          # 시술 방법 (절제, 주입 등)
+#     "425391005": "USING_ACCESS_DEVICE",             # 접근 기구 (복강경 등)
+#     "424226004": "USING_DEVICE",                    # 사용 기구
+#     "127489000": "HAS_ACTIVE_INGREDIENT",           # 약제 주성분
+#     "411116001": "HAS_MANUFACTURED_DOSE_FORM",      # 약제 제형
+#     "762949000": "HAS_PRECISE_ACTIVE_INGREDIENT",   # 정밀 주성분
+#     "246075003": "CAUSATIVE_AGENT",                 # 원인 물질/병원체
+
+#     # --- 신규 추가 10개 (상위 핵심 속성) ---
+#     "363714003": "INTERPRETS",                      # 검사/관찰 대상 항목
+#     "363713009": "HAS_INTERPRETATION",              # 검사/관찰 해석 결과
+#     "370135005": "PATHOLOGICAL_PROCESS",            # 병리적 과정 (감염, 자가면역 등)
+#     "272741003": "LATERALITY",                      # 좌/우/양측 구분
+#     "246454002": "OCCURRENCE",                      # 발생 시기 (선천성 등)
+#     "42752001":  "DUE_TO",                          # 원인 (~로 인한)
+#     "732943007": "HAS_BASIS_OF_STRENGTH_SUBSTANCE", # 약제 함량 기준 성분
+#     "246093002": "COMPONENT",                       # 구성 성분
+#     "363699004": "DIRECT_DEVICE",                   # 시술에 직접 쓰이는 기구
+#     "424361007": "USING_SUBSTANCE",                 # 시술에 사용되는 물질
+# }
+
 REL_TYPE_MAP = {
-    "116680003": "IS_A",                      # 유개념 계층
-    "363698007": "FINDING_SITE",              # 병변 부위
-    "116676008": "ASSOCIATED_MORPHOLOGY",     # 병리학적 형태
-    "363704007": "PROCEDURE_SITE",            # 시술 부위 (전체)
-    "405813007": "PROCEDURE_SITE_DIRECT",     # 직접 시술 부위
-    "405814001": "PROCEDURE_SITE_INDIRECT",   # 간접 시술 부위
-    "260686004": "METHOD",                    # 시술 방법 (절제, 주입 등)
-    "425391005": "USING_ACCESS_DEVICE",       # 접근 기구 (복강경 등)
-    "424226004": "USING_DEVICE",              # 사용 기구
-    "127489000": "HAS_ACTIVE_INGREDIENT",     # 약제 주성분
-    "411116001": "HAS_MANUFACTURED_DOSE_FORM",# 약제 제형
-    "762949000": "HAS_PRECISE_ACTIVE_INGREDIENT", # 정밀 주성분
-    "246075003": "CAUSATIVE_AGENT",           # 원인 물질/병원체
+    # --- 기존 핵심 13개 ---
+    "116680003": "IS_A",                            # 유개념 계층
+    "363698007": "FINDING_SITE",                    # 병변 부위
+    "116676008": "ASSOCIATED_MORPHOLOGY",           # 병리학적 형태
+    "363704007": "PROCEDURE_SITE",                  # 시술 부위 (전체)
+    "405813007": "PROCEDURE_SITE_DIRECT",           # 직접 시술 부위
+    "405814001": "PROCEDURE_SITE_INDIRECT",         # 간접 시술 부위
+    "260686004": "METHOD",                          # 시술 방법 (절제, 주입 등)
+    "425391005": "USING_ACCESS_DEVICE",             # 접근 기구 (복강경 등)
+    "424226004": "USING_DEVICE",                    # 사용 기구
+    "127489000": "HAS_ACTIVE_INGREDIENT",           # 약제 주성분
+    "411116001": "HAS_MANUFACTURED_DOSE_FORM",      # 약제 제형
+    "762949000": "HAS_PRECISE_ACTIVE_INGREDIENT",   # 정밀 주성분
+    "246075003": "CAUSATIVE_AGENT",                 # 원인 물질/병원체
+
+    # --- 신규 추가 10개 (상위 핵심 속성) ---
+    "363714003": "INTERPRETS",                      # 검사/관찰 대상 항목
+    "363713009": "HAS_INTERPRETATION",              # 검사/관찰 해석 결과
+    "370135005": "PATHOLOGICAL_PROCESS",            # 병리적 과정 (감염, 자가면역 등)
+    "272741003": "LATERALITY",                      # 좌/우/양측 구분
+    "246454002": "OCCURRENCE",                      # 발생 시기 (선천성 등)
+    "42752001":  "DUE_TO",                          # 원인 (~로 인한)
+    "732943007": "HAS_BASIS_OF_STRENGTH_SUBSTANCE", # 약제 함량 기준 성분
+    "246093002": "COMPONENT",                       # 구성 성분
+    "363699004": "DIRECT_DEVICE",                   # 시술에 직접 쓰이는 기구
+    "424361007": "USING_SUBSTANCE",                 # 시술에 사용되는 물질
+
+    # --- 추가 승격 대상 (성격 및 대칭성 기반 추천) ---
+    "363701004": "DIRECT_SUBSTANCE",                # 시술의 직접 대상 물질 (USING_SUBSTANCE와 대칭, 4,511건)
+    "263502005": "CLINICAL_COURSE",                 # 임상 경과 (급성/만성 구분, 6,391건)
+    "116686009": "HAS_SPECIMEN",                    # 검사 대상 검체 (검사-검체 교차 연결, 3,089건)
+    "363702006": "HAS_FOCUS",                       # 행위의 대상 질환/소견 (진단/선별검사 등, 5,354건)
+    "363703001": "HAS_INTENT",                      # 시술 목적/의도 (치료/진단/완화 등, 3,899건)
+    "408729009": "FINDING_CONTEXT",                 # 소견 맥락 (의심/배제/확정 등, 2,607건)
+    "246090004": "ASSOCIATED_FINDING",              # 연관 임상 소견 (2,590건)
+    "363589002": "ASSOCIATED_PROCEDURE",            # 연관 시술 (2,550건)
 }
 
 active_rels["type"] = active_rels["typeId"].map(REL_TYPE_MAP).fillna("HAS_ATTRIBUTE")
