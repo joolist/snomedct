@@ -286,4 +286,14 @@ CALL (row) {
   MATCH (c:Concept {conceptId: row.conceptId})
   SET c.term_ko = CASE WHEN row.term_ko <> '' THEN row.term_ko ELSE c.term_ko END,
       c.synonyms_ko = CASE WHEN row.synonyms_ko <> '' THEN split(row.synonyms_ko, '|') ELSE c.synonyms_ko END
-} IN TRANSACTIONS OF 10000 ROWS;
+} IN TRANSACTIONS OF 10000 ROWS
+;
+
+
+/**************************************************************/
+/**************************************************************/
+/**************************************************************/
+
+// "개흉적 심장수술마취관리기본 (1시간 기준)" 
+Match (o:OrderItem)-[r]->(c:Concept)-[r2*1..2]->(c2:Concept)
+where o.Item_id in ['100011', '100015']
